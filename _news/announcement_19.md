@@ -3,4 +3,4 @@ layout: post
 date: 2026-12-18 
 inline: true
 ---
-Our paper has been accepted at [ICLR 2027](https://iclr.cc/). More details to follow soon. Congratulations to Kamimura and Makida!
+Our paper unifying existing causal models, "Quantile Geometry: Finite-Rank Drift Ratios for Causal Discovery," has been accepted to [ICLR 2027](https://iclr.cc/). Congratulations to Kamimura and Makida!
